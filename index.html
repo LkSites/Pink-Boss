@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="pt-PT" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PINKBOSS STORE | Moda Feminina, Alfaiataria &amp; Estilo</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- CSS Externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header id="navbar" class="navbar">
+        <div class="container nav-container">
+            <a href="#inicio" class="logo-link" aria-label="PINKBOSS STORE Início">
+                <div class="pinkboss-emblem">
+                    <span class="emblem-main">PINKBOSS</span>
+                    <span class="emblem-sub">STORE</span>
+                </div>
+            </a>
+
+            <nav class="nav-links" aria-label="Navegação Principal">
+                <a href="#inicio">Início</a>
+                <a href="#sobre">A Marca</a>
+                <a href="#loja">Loja Online</a>
+                <a href="#lookbook">Lookbook</a>
+                <a href="#atendimento">Atendimento VIP</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="cart-toggle-btn" class="cart-btn" aria-label="Abrir Sacola de Compras">
+                    <i data-lucide="shopping-bag"></i>
+                    <span>Sacola</span>
+                    <span id="cart-count" class="cart-badge">0</span>
+                </button>
+                <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Abrir Menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="mobile-menu">
+            <a href="#inicio" class="mobile-link">Início</a>
+            <a href="#sobre" class="mobile-link">A Marca</a>
+            <a href="#loja" class="mobile-link">Loja Online</a>
+            <a href="#lookbook" class="mobile-link">Lookbook</a>
+            <a href="#atendimento" class="mobile-link">Atendimento VIP</a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="inicio" class="hero">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1920&q=85" alt="Moda feminina elegante e sofisticada na PINKBOSS STORE">
+            <div class="hero-overlay"></div>
+        </div>
+
+        <div class="container hero-content">
+            <span class="badge-rose reveal">Nova Coleção &bull; Alfaiataria &bull; Casual Chic</span>
+            <h1 class="hero-title reveal">Presença Marcante e Sofisticação em <span>Cada Detalhe</span>.</h1>
+            <p class="hero-subtitle reveal">
+                A <strong>PINKBOSS STORE</strong> reúne peças selecionadas com caimento impecável, tecidos fluidos e cortes contemporâneos para mulheres que unem confiança, conforto e personalidade no dia a dia.
+            </p>
+            <div class="hero-buttons reveal">
+                <a href="#loja" class="btn btn-rose btn-lg">
+                    <i data-lucide="sparkles"></i> Ver Coleção na Loja
+                </a>
+                <a href="#lookbook" class="btn btn-outline-light btn-lg">
+                    <i data-lucide="eye"></i> Explorar Lookbook
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE A MARCA / TEXTO EDITORIAL -->
+    <section id="sobre" class="section section-blush">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-media reveal">
+                    <div class="about-img">
+                        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=85" alt="Look moderno e elegante da coleção PinkBoss">
+                    </div>
+                    <div class="about-quote">
+                        <i data-lucide="crown"></i>
+                        <p>"Vestir-se bem é uma forma silenciosa de afirmar quem você é — com leveza, elegância e atitude."</p>
+                    </div>
+                </div>
+
+                <div class="about-content reveal">
+                    <span class="section-tag">Essência PinkBoss</span>
+                    <h2 class="section-title">Moda Pensada para Acompanhar o <span>Seu Ritmo</span></h2>
+                    <p>
+                        Na <strong>PINKBOSS STORE</strong>, cada coleção nasce do equilíbrio entre tendências atuais e peças atemporais que transitam com facilidade do trabalho ao jantar ou ao fim de semana.
+                    </p>
+                    <p>
+                        Priorizamos malhas encorpadas, viscose de toque macio, alfaiataria estruturada e modelagens que valorizam diferentes silhuetas sem abrir mão da liberdade de movimentos.
+                    </p>
+
+                    <div class="highlights-list">
+                        <div class="highlight-item">
+                            <div class="highlight-icon"><i data-lucide="scissors"></i></div>
+                            <div>
+                                <h4>Modelagem &amp; Caimento</h4>
+                                <p>Cortes precisos e acabamentos cuidadosos que vestem bem em diferentes ocasiões.</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon"><i data-lucide="gem"></i></div>
+                            <div>
+                                <h4>Tecidos Selecionados</h4>
+                                <p>Composições confortáveis, respiráveis e com excelente durabilidade após a lavagem.</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon"><i data-lucide="heart"></i></div>
+                            <div>
+                                <h4>Curadoria Exclusiva</h4>
+                                <p>Drops frequentes com vestidos, conjuntos, blazers, camisas e acessórios-chave.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOJA ONLINE INTERATIVA -->
+    <section id="loja" class="section section-white">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <span class="section-tag">Vitrine &amp; Compras</span>
+                <h2 class="section-title">Loja <span>PINKBOSS STORE</span></h2>
+                <p class="section-desc">
+                    Pesquise por peça ou filtre por categoria, escolha o tamanho ideal e monte a sua sacola para finalizar o pedido.
+                </p>
+            </div>
+
+            <!-- Busca e Filtros -->
+            <div class="shop-controls reveal">
+                <div class="search-box">
+                    <i data-lucide="search"></i>
+                    <input type="text" id="product-search" placeholder="Buscar vestido, blazer, conjunto, camisa, tricô...">
+                </div>
+
+                <div class="shop-filters" role="tablist">
+                    <button class="filter-btn active" data-filter="todos">Todas as Peças</button>
+                    <button class="filter-btn" data-filter="vestidos">Vestidos</button>
+                    <button class="filter-btn" data-filter="alfaiataria">Alfaiataria &amp; Conjuntos</button>
+                    <button class="filter-btn" data-filter="blusas">Blusas &amp; Camisas</button>
+                    <button class="filter-btn" data-filter="malhas">Tricôs &amp; Casacos</button>
+                </div>
+            </div>
+
+            <!-- Grid de Produtos (Renderizado via JS) -->
+            <div id="products-grid" class="products-grid"></div>
+        </div>
+    </section>
+
+    <!-- LOOKBOOK & GUIA DE ESTILO (TEXTO EDITORIAL) -->
+    <section id="lookbook" class="section section-blush">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <span class="section-tag">Editorial &amp; Inspirações</span>
+                <h2 class="section-title">Lookbook &amp; Dicas de <span>Estilo</span></h2>
+                <p class="section-desc">
+                    Combinações práticas e sugestões da PINKBOSS STORE para montar produções elegantes sem complicação.
+                </p>
+            </div>
+
+            <div class="lookbook-grid">
+                <article class="look-card reveal">
+                    <div class="look-img">
+                        <img src="https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format&fit=crop&w=800&q=85" alt="Vestido elegante para eventos e encontros">
+                        <span class="look-tag">Elegância</span>
+                    </div>
+                    <div class="look-body">
+                        <h3>Vestidos fluidos: do dia leve à noite sofisticada</h3>
+                        <p>
+                            Peças em tecido leve com movimento ganham ar casual com rasteiras ou tênis limpos durante o dia e transformam-se num visual marcante à noite com salto fino e brincos delicados.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="look-card reveal">
+                    <div class="look-img">
+                        <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=800&q=85" alt="Blazer e alfaiataria contemporânea">
+                        <span class="look-tag">Alfaiataria</span>
+                    </div>
+                    <div class="look-body">
+                        <h3>Como usar alfaiataria com ar moderno e descomplicado</h3>
+                        <p>
+                            Combine blazers ou coletes estruturados com t-shirt básica ou top de malha para quebrar a formalidade excessiva. É uma fórmula infalível para reuniões, viagens e produções urbanas.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="look-card reveal">
+                    <div class="look-img">
+                        <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=800&q=85" alt="Produção feminina em cenário luminoso">
+                        <span class="look-tag">Cartela PinkBoss</span>
+                    </div>
+                    <div class="look-body">
+                        <h3>Rosa suave, off-white e tons neutros em harmonia</h3>
+                        <p>
+                            O rosa-quartzo e o rosa-chiclete suave dialogam perfeitamente com off-white, bege, caramelo e preto. Apostar em tons neutros ao redor deixa a peça principal em destaque com sofisticação.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ATENDIMENTO VIP & CONTATO -->
+    <section id="atendimento" class="section section-rose">
+        <div class="container">
+            <div class="vip-wrapper reveal">
+                <div class="vip-info">
+                    <span class="section-tag light">Consultoria &amp; Encomendas</span>
+                    <h2 class="section-title light">Atendimento <span>PINKBOSS</span> Personalizado</h2>
+                    <p>
+                        Precisa de ajuda para escolher tamanho, combinar looks ou reservar uma peça da nova coleção? Fale com a nossa equipa e receba atendimento dedicado.
+                    </p>
+
+                    <div class="vip-cards">
+                        <div class="vip-card">
+                            <i data-lucide="clock"></i>
+                            <div>
+                                <h5>Horário de Atendimento</h5>
+                                <p>Segunda a Sexta: 09h às 19h | Sábado: 09h às 16h</p>
+                            </div>
+                        </div>
+                        <div class="vip-card">
+                            <i data-lucide="package-check"></i>
+                            <div>
+                                <h5>Envio &amp; Troca Facilitada</h5>
+                                <p>Despacho cuidadoso e suporte ágil para trocas de tamanho.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="vip-form-card">
+                    <form id="vip-form" novalidate>
+                        <h3>Falar com a PINKBOSS STORE</h3>
+
+                        <div class="form-group">
+                            <label for="customer-name">Seu Nome *</label>
+                            <input type="text" id="customer-name" placeholder="Ex: Camila Rocha" required>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="customer-phone">WhatsApp *</label>
+                                <input type="tel" id="customer-phone" placeholder="(11) 99999-9999" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="customer-size">Tamanho Habitual</label>
+                                <select id="customer-size">
+                                    <option value="PP">PP</option>
+                                    <option value="P">P</option>
+                                    <option value="M" selected>M</option>
+                                    <option value="G">G</option>
+                                    <option value="GG">GG</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="customer-interest">Peça ou Assunto *</label>
+                            <input type="text" id="customer-interest" placeholder="Ex: Dúvida sobre medidas do Blazer Rose ou Conjunto Linho" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="customer-notes">Observações</label>
+                            <input type="text" id="customer-notes" placeholder="Ex: Preferência por entrega ou retirada...">
+                        </div>
+
+                        <button type="submit" class="btn btn-rose btn-full">
+                            Enviar Mensagem
+                        </button>
+                    </form>
+
+                    <div id="vip-success" class="vip-success hidden">
+                        <div class="success-icon">
+                            <i data-lucide="check-circle-2"></i>
+                        </div>
+                        <h3>Mensagem Enviada!</h3>
+                        <p id="vip-success-text"></p>
+                        <button id="new-vip-btn" class="btn btn-outline-rose">Enviar Nova Mensagem</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="pinkboss-emblem footer-emblem">
+                        <span class="emblem-main">PINKBOSS</span>
+                        <span class="emblem-sub">STORE</span>
+                    </div>
+                    <p>
+                        Moda feminina contemporânea, alfaiataria, vestidos e peças essenciais com estilo e personalidade.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Coleção</h4>
+                    <ul>
+                        <li><a href="#loja">Vestidos</a></li>
+                        <li><a href="#loja">Alfaiataria &amp; Conjuntos</a></li>
+                        <li><a href="#loja">Blusas &amp; Camisas</a></li>
+                        <li><a href="#loja">Tricôs &amp; Casacos</a></li>
+                        <li><a href="#lookbook">Lookbook</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contato</h4>
+                    <ul class="contact-list">
+                        <li><i data-lucide="map-pin"></i> Rua Augusta, 1580 — Jardins</li>
+                        <li><i data-lucide="phone"></i> (11) 3088-4210</li>
+                        <li><i data-lucide="smartphone"></i> (11) 99876-5432 (WhatsApp)</li>
+                        <li><i data-lucide="mail"></i> contato@pinkbossstore.com.br</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 PINKBOSS STORE. Todos os direitos reservados.</p>
+                <p>Moda Feminina &bull; Estilo &bull; Sofisticação</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SACOLA LATERAL (DRAWER) -->
+    <aside id="cart-drawer" class="cart-drawer" aria-hidden="true">
+        <div class="cart-backdrop" id="cart-backdrop"></div>
+        <div class="cart-panel">
+            <div class="cart-header">
+                <h3><i data-lucide="shopping-bag"></i> Sua Sacola</h3>
+                <button id="cart-close-btn" class="icon-btn" aria-label="Fechar Sacola">
+                    <i data-lucide="x"></i>
+                </button>
+            </div>
+
+            <div id="cart-items-container" class="cart-items"></div>
+
+            <div class="cart-footer">
+                <div class="cart-total-row">
+                    <span>Subtotal</span>
+                    <strong id="cart-total">R$ 0,00</strong>
+                </div>
+                <button id="checkout-btn" class="btn btn-rose btn-full">
+                    <i data-lucide="message-circle"></i> Finalizar Pedido via WhatsApp
+                </button>
+                <p id="checkout-feedback" class="checkout-feedback hidden"></p>
+            </div>
+        </div>
+    </aside>
+
+    <!-- MODAL DE DETALHES & TAMANHO -->
+    <div id="product-modal" class="modal" aria-hidden="true">
+        <div class="modal-backdrop" id="modal-backdrop"></div>
+        <div class="modal-content">
+            <button id="close-modal" class="modal-close" aria-label="Fechar Modal">
+                <i data-lucide="x"></i>
+            </button>
+            <div class="modal-body" id="modal-body"></div>
+        </div>
+    </div>
+
+    <!-- JavaScript Externo -->
+    <script src="script.js"></script>
+</body>
+</html>
